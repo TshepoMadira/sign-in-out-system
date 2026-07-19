@@ -13,7 +13,7 @@ export default function App() {
         <button onClick={() => setTab('admin')}>Admin</button>
       </nav>
       {tab === 'kiosk' ? <Kiosk /> : <Admin />}
-      <footer className="app-footer">Build & Imagined by Tshepo Madiraa</footer>
+      <footer className="app-footer">Build & Imagined by Tshepo Madira</footer>
     </div>
   );
 }
