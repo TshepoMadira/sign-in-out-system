@@ -77,3 +77,19 @@ body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Inter
 .avatar-placeholder { width:48px; height:48px; border-radius:50%; background:var(--bg-alt); border:2px solid var(--border); display:flex; align-items:center; justify-content:center; font-family:'Fraunces',serif; font-weight:600; font-size:16px; color:var(--primary); }
 .worker-cell { display:flex; align-items:center; gap:12px; }
 .photo-input { font-size:12px; }
+
+.kiosk-wrap {
+  min-height: calc(100vh - 74px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  animation: bg-shift 3s ease-out forwards; /* add this line */
+}
+
+@keyframes bg-shift {
+  0%   { background-color: #cdeafe; }
+  100% { background-color: var(--bg); }
+}

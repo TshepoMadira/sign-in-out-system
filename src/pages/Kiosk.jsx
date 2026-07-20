@@ -2,6 +2,7 @@ import { useState } from 'react';
 import PinPad from '../components/PinPad';
 import { getWorkers, getRecords, saveRecords } from '../lib/storage';
 
+
 export default function Kiosk() {
   const [message, setMessage] = useState('');
   const [isError, setIsError] = useState(false);
